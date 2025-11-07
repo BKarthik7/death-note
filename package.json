@@ -1,0 +1,12 @@
+{
+  "name": "death-note",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://BKarthik7.github.io/death-note",
+  "scripts": {
+    "deploy": "npx gh-pages -d . -b gh-pages"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.0.0"
+  }
+}
